@@ -11,7 +11,7 @@ if [ ! -f "./models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf" ]; then
 fi
 
 # Check if llama binary exists
-if [ ! -f "./llama.cpp/build/bin/llama-simple-chat" ]; then
+if [ ! -f "./llama.cpp/build/bin/llama-simple" ]; then
     echo "ERROR: Llama binary not found!"
     exit 1
 fi

@@ -16,7 +16,7 @@ intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents)
 
 # Configuration
-LLAMA_BINARY = './llama.cpp/build/bin/llama-simple-chat'
+LLAMA_BINARY = './llama.cpp/build/bin/llama-simple'
 MODEL_PATH = './models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf'
 
 class LlamaChat:
